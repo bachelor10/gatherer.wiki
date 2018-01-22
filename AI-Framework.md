@@ -1,7 +1,7 @@
 # Possible choices
 
 * Keras
-* mxnet
+* MXnet
 * Caffe
 
 These libraries are three of the most popular python libraries for deep learning. They have been chosen as a starting point because of this [pyimagesearch](https://www.pyimagesearch.com/2016/06/27/my-top-9-favorite-python-deep-learning-libraries/) article.
@@ -40,5 +40,11 @@ Keras has great support for Recurrent neural networks and Long-short term memory
 CAFFE (Convolutional Architecture for Fast Feature Embedding) is a deep learning framework, originally developed at UC Berkeley. It is open source, under a BSD license. It is written in C++, with a Python interface. (From [wikipedia](https://en.wikipedia.org/wiki/Caffe_(software)))
 
 
-
 Caffe is currently not supporting Recurrent neural network, (Caffe2 from facebook has included this in april 2017), and is therefore probably not the best match for our project.
+
+## MXnet
+
+Apache MXNet is a modern open-source deep learning framework used to train, and deploy deep neural networks. It is scalable, allowing for fast model training, and supports a flexible programming model and multiple languages (C++, Python, Julia, Matlab, JavaScript, Go, R, Scala, Perl, Wolfram Language)
+
+The MXNet library is portable and can scale to multiple GPUs[1] and multiple machines. MXNet is supported by major Public Cloud providers including AWS[2] and Azure.[3] Amazon has chosen MXNet as its deep learning framework of choice at AWS. Currently, MXNet is supported by Intel, Dato, Baidu, Microsoft, Wolfram Research, and research institutions such as Carnegie Mellon, MIT, the University of Washington, and the Hong Kong University of Science and Technology. (From [wikipedia](https://en.wikipedia.org/wiki/MXNet))
+
