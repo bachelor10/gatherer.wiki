@@ -44,7 +44,24 @@ Caffe is currently not supporting Recurrent neural network, (Caffe2 from faceboo
 
 ## MXnet
 
+### Description
 Apache MXNet is a modern open-source deep learning framework used to train, and deploy deep neural networks. It is scalable, allowing for fast model training, and supports a flexible programming model and multiple languages (C++, Python, Julia, Matlab, JavaScript, Go, R, Scala, Perl, Wolfram Language)
 
 The MXNet library is portable and can scale to multiple GPUs[1] and multiple machines. MXNet is supported by major Public Cloud providers including AWS[2] and Azure.[3] Amazon has chosen MXNet as its deep learning framework of choice at AWS. Currently, MXNet is supported by Intel, Dato, Baidu, Microsoft, Wolfram Research, and research institutions such as Carnegie Mellon, MIT, the University of Washington, and the Hong Kong University of Science and Technology. (From [wikipedia](https://en.wikipedia.org/wiki/MXNet))
+
+### MXnet for predicting bitmaps
+[MXnet notebooks - MNIST](https://github.com/dmlc/mxnet-notebooks/blob/master/python/tutorials/mnist.ipynb)
+
+### MXnet for timeseries
+[MXnet kaggle example](https://github.com/apache/incubator-mxnet/tree/master/example/kaggle-ndsb2)
+
+# Conclusion
+
+After looking at different examples, Keras seems to be a good starting point. It has a relativly simple API and support for all our needs. It can also be run using tensorflow backend. Keras also has many examples for use in Python.
+
+### Other possible framworks
+
+* Torch
+* Lasagne
+* Theano
 
