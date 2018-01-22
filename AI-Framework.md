@@ -24,3 +24,8 @@ Use Keras if you need a deep learning library that:
 
 ### Keras and timeseries
 
+Keras has great support for Recurrent neural networks and Long-short term memory(LSTM) model. Some example include:
+
+[Multivariate Time Series Forecasting with LSTMs in Keras](https://machinelearningmastery.com/multivariate-time-series-forecasting-lstms-keras/)
+
+
