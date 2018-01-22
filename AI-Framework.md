@@ -19,13 +19,23 @@ Use Keras if you need a deep learning library that:
 * Supports both convolutional networks and recurrent networks, as well as combinations of the two.
 * Runs seamlessly on CPU and GPU.
 
-### Keras for predicting bitmaps ets.?
+### Keras for predicting bitmaps images
 
+[MNIST Handwritten Digit Recognition in Keras](https://nextjournal.com/gkoehler/digit-recognition-with-keras)
+[MNIST with Keras Github (99.25% accuracy)](https://github.com/hwchong/MNIST_DRAW/blob/master/Training/notebooks/Keras-1.2.2-mnist-cnn.ipynb)
 
 ### Keras and timeseries
 
-Keras has great support for Recurrent neural networks and Long-short term memory(LSTM) model. Some example include:
+Keras has great support for Recurrent neural networks and Long-short term memory(LSTM) model. An example:
 
 [Multivariate Time Series Forecasting with LSTMs in Keras](https://machinelearningmastery.com/multivariate-time-series-forecasting-lstms-keras/)
 
+## Caffe
 
+### Description
+
+CAFFE (Convolutional Architecture for Fast Feature Embedding) is a deep learning framework, originally developed at UC Berkeley. It is open source, under a BSD license. It is written in C++, with a Python interface.
+
+[Caffe wiki](https://en.wikipedia.org/wiki/Caffe_(software))
+
+Caffe is currently not supporting Recurrent neural network, (Caffe2 from facebook has included this in april 2017), and is therefore probably not the best match for our project.
