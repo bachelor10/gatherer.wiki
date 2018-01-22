@@ -37,8 +37,8 @@ Keras has great support for Recurrent neural networks and Long-short term memory
 
 ### Description
 
-CAFFE (Convolutional Architecture for Fast Feature Embedding) is a deep learning framework, originally developed at UC Berkeley. It is open source, under a BSD license. It is written in C++, with a Python interface.
+CAFFE (Convolutional Architecture for Fast Feature Embedding) is a deep learning framework, originally developed at UC Berkeley. It is open source, under a BSD license. It is written in C++, with a Python interface. (From [wikipedia](https://en.wikipedia.org/wiki/Caffe_(software)))
 
-[Caffe wiki](https://en.wikipedia.org/wiki/Caffe_(software))
+
 
 Caffe is currently not supporting Recurrent neural network, (Caffe2 from facebook has included this in april 2017), and is therefore probably not the best match for our project.
