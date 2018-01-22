@@ -19,9 +19,12 @@ Use Keras if you need a deep learning library that:
 * Supports both convolutional networks and recurrent networks, as well as combinations of the two.
 * Runs seamlessly on CPU and GPU.
 
-### Keras for predicting bitmaps images
+### Keras for predicting images
+
+Images are used in many examples in Keras, and should be pretty straightforward. Some examples:
 
 [MNIST Handwritten Digit Recognition in Keras](https://nextjournal.com/gkoehler/digit-recognition-with-keras)
+
 [MNIST with Keras Github (99.25% accuracy)](https://github.com/hwchong/MNIST_DRAW/blob/master/Training/notebooks/Keras-1.2.2-mnist-cnn.ipynb)
 
 ### Keras and timeseries
